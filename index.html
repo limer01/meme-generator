@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meme Generator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <h1>Meme Generator</h1>
+        <p class="subtitle">Pick a template, add text, download your meme.</p>
+      </header>
+
+      <section class="panel" aria-labelledby="templates-heading">
+        <h2 id="templates-heading">Templates</h2>
+        <div class="template-grid" id="template-grid" role="listbox" aria-label="Built-in templates">
+          <button
+            type="button"
+            class="template-thumb"
+            role="option"
+            data-src="assets/templates/template1.svg"
+            aria-label="Template 1"
+          >
+            <img src="assets/templates/template1.svg" alt="" width="120" height="90" />
+          </button>
+          <button
+            type="button"
+            class="template-thumb"
+            role="option"
+            data-src="assets/templates/template2.svg"
+            aria-label="Template 2"
+          >
+            <img src="assets/templates/template2.svg" alt="" width="120" height="90" />
+          </button>
+          <button
+            type="button"
+            class="template-thumb"
+            role="option"
+            data-src="assets/templates/template3.svg"
+            aria-label="Template 3"
+          >
+            <img src="assets/templates/template3.svg" alt="" width="120" height="90" />
+          </button>
+          <button
+            type="button"
+            class="template-thumb"
+            role="option"
+            data-src="assets/templates/template4.svg"
+            aria-label="Template 4"
+          >
+            <img src="assets/templates/template4.svg" alt="" width="120" height="90" />
+          </button>
+        </div>
+        <div class="upload-row">
+          <label for="image-upload" class="upload-label">Upload your own image</label>
+          <input type="file" id="image-upload" accept="image/*" />
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="text-heading">
+        <h2 id="text-heading">Text</h2>
+        <div class="controls">
+          <label for="top-text">Top text</label>
+          <input type="text" id="top-text" placeholder="TOP TEXT" maxlength="200" />
+
+          <label for="bottom-text">Bottom text</label>
+          <input type="text" id="bottom-text" placeholder="BOTTOM TEXT" maxlength="200" />
+
+          <label for="font-size">
+            Font size: <span id="font-size-value">48</span>px
+          </label>
+          <input type="range" id="font-size" min="24" max="120" value="48" />
+        </div>
+      </section>
+
+      <section class="panel preview-panel" aria-labelledby="preview-heading">
+        <h2 id="preview-heading">Preview</h2>
+        <div class="canvas-wrap">
+          <canvas id="meme-canvas" aria-label="Meme preview"></canvas>
+          <p id="empty-state" class="empty-state">Select a template or upload an image to get started.</p>
+        </div>
+        <button type="button" id="download-btn" class="download-btn" disabled>
+          Download meme
+        </button>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

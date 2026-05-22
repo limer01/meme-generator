@@ -1,0 +1,32 @@
+---
+description: Do not use emojis in responses, UI copy, or code
+alwaysApply: true
+---
+
+# No emojis
+
+Do not use emojis anywhere in this project.
+
+## Applies to
+
+- Assistant replies and explanations
+- User-facing UI text (labels, buttons, placeholders, empty states, errors)
+- Comments and documentation
+- Commit messages and PR descriptions (when you author them)
+
+## Instead
+
+- Use plain text and punctuation for tone and emphasis
+- Prefer clear, descriptive wording over decorative symbols
+
+## Examples
+
+```
+// BAD
+<button>Download meme 🎉</button>
+<p>All done! ✨</p>
+
+// GOOD
+<button>Download meme</button>
+<p>Download complete.</p>
+```
